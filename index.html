@@ -1,183 +1,601 @@
 <!DOCTYPE html>
 <html lang="ko">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>런웨이 LMS</title>
-  <meta name="description" content="런웨이 + 큐피트로 교육 운영을 완전히 자동화하세요. AI 기반 통합 LMS 플랫폼입니다.">
-  <meta property="og:title" content="런웨이 LMS">
-  <meta property="og:description" content="AI 기반 통합 LMS 플랫폼, 런웨이">
-  <!-- Pretendard 폰트 불러오기 (CDN) -->
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Pretendard', sans-serif;
-      background: #0b0b0f;
-      color: white;
-      overflow-x: hidden;
-    }
-
-    section {
-      padding: 120px 20px;
-      max-width: 1200px;
-      margin: auto;
-    }
-
-    .hero {
-      text-align: center;
-      background: radial-gradient(circle at top, #6c5cff, #0b0b0f);
-    }
-
-    h1 {
-      font-size: 48px;
-      margin-bottom: 20px;
-    }
-
-    h2 {
-      font-size: 32px;
-      margin-bottom: 40px;
-      text-align: center;
-    }
-
-    p {
-      opacity: 0.8;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 14px 28px;
-      background: linear-gradient(135deg, #6c5cff, #9a8cff);
-      border-radius: 10px;
-      margin-top: 20px;
-      text-decoration: none;
-      color: white;
-      transition: 0.3s;
-    }
-
-    .btn:hover {
-      transform: scale(1.05);
-      box-shadow: 0 0 20px rgba(108, 92, 255, 0.6);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: rgba(255, 255, 255, 0.05);
-      padding: 24px;
-      border-radius: 16px;
-      transition: 0.4s;
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .card:hover {
-      transform: translateY(-10px) scale(1.02);
-      box-shadow: 0 10px 40px rgba(108, 92, 255, 0.3);
-    }
-
-    .fade-up {
-      opacity: 0;
-      transform: translateY(40px);
-      transition: 0.8s ease;
-    }
-
-    .fade-up.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .highlight {
-      color: #9a8cff;
-    }
-  </style>
+  <meta name="description" content="공공기관 교육 운영을 위한 통합 LMS 솔루션. 교육 개설부터 수강 관리, 이수 통계까지 하나의 시스템으로 효율적으로 관리하세요.">
+  <meta name="keywords" content="LMS, 학습관리시스템, 공공기관 교육, HRD, 사내교육, 교육관리">
+  <meta property="og:title" content="EduFlow LMS - 공공기관 교육 운영을 위한 통합 LMS">
+  <meta property="og:description" content="교육 개설부터 수강 관리, 이수 통계까지 하나의 시스템으로 효율적으로 관리하세요.">
+  <meta property="og:type" content="website">
+  <title>EduFlow LMS - 공공기관 교육 운영을 위한 통합 LMS</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <rect width="32" height="32" rx="8" fill="#2563EB"/>
+          <path d="M8 22V10l8 4-8 4V22zm8-4l8-4v8l-8-4z" fill="#fff"/>
+        </svg>
+        <span>EduFlow</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#features">핵심 기능</a>
+        <a href="#usecases">적용 사례</a>
+        <a href="#benefits">도입 효과</a>
+        <a href="#contact">문의하기</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-  <!-- HERO -->
-  <section class="hero fade-up">
-    <h1>AI 기반 LMS 플랫폼</h1>
-    <p>런웨이 + 큐피트로 교육 운영을 완전히 자동화하세요</p>
-    <a href="#" class="btn">데모 요청</a>
-  </section>
-
-  <!-- 문제 -->
-  <section class="fade-up">
-    <h2>이런 고민 있으시죠?</h2>
-    <div class="grid">
-      <div class="card">교육 과정이 많아 찾기 어려움</div>
-      <div class="card">운영 관리 리소스 과다</div>
-      <div class="card">성과 측정 불가능</div>
+  <!-- 1. Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>공공기관 교육 운영을 위한<br>통합 <span class="text-primary">LMS</span></h1>
+        <p class="hero-sub">교육 개설부터 수강 관리, 이수 통계까지<br>하나의 시스템으로 효율적으로 관리하세요</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary btn-lg">도입 문의하기</a>
+          <a href="#contact" class="btn btn-outline btn-lg">데모 요청</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>150+</strong><span>도입 기관</span>
+          </div>
+          <div class="stat-item">
+            <strong>50만+</strong><span>누적 수강자</span>
+          </div>
+          <div class="stat-item">
+            <strong>99.9%</strong><span>서비스 안정성</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="dashboard-mock">
+          <div class="mock-header">
+            <div class="mock-dots"><span></span><span></span><span></span></div>
+            <div class="mock-title">EduFlow Dashboard</div>
+          </div>
+          <div class="mock-body">
+            <div class="mock-sidebar">
+              <div class="mock-menu-item active"></div>
+              <div class="mock-menu-item"></div>
+              <div class="mock-menu-item"></div>
+              <div class="mock-menu-item"></div>
+              <div class="mock-menu-item"></div>
+            </div>
+            <div class="mock-content">
+              <div class="mock-top-cards">
+                <div class="mock-card blue">
+                  <div class="mock-card-label">진행 중 교육</div>
+                  <div class="mock-card-value">24</div>
+                </div>
+                <div class="mock-card green">
+                  <div class="mock-card-label">이수 완료</div>
+                  <div class="mock-card-value">1,284</div>
+                </div>
+                <div class="mock-card orange">
+                  <div class="mock-card-label">이수율</div>
+                  <div class="mock-card-value">94.2%</div>
+                </div>
+              </div>
+              <div class="mock-chart">
+                <div class="mock-chart-title">월별 이수 현황</div>
+                <div class="mock-bars">
+                  <div class="mock-bar" style="height:40%"></div>
+                  <div class="mock-bar" style="height:55%"></div>
+                  <div class="mock-bar" style="height:45%"></div>
+                  <div class="mock-bar" style="height:70%"></div>
+                  <div class="mock-bar" style="height:60%"></div>
+                  <div class="mock-bar" style="height:85%"></div>
+                  <div class="mock-bar" style="height:75%"></div>
+                  <div class="mock-bar" style="height:90%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- 해결 -->
-  <section class="fade-up">
-    <h2><span class="highlight">런웨이</span>가 해결합니다</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>통합 LMS</h3>
-        <p>과정, 차수, 운영을 하나로 관리</p>
+  <!-- 2. Pain Point Section -->
+  <section class="section painpoint" id="painpoint">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Problem</p>
+        <h2>아직도 수작업으로<br>교육을 관리하고 계신가요?</h2>
       </div>
-      <div class="card">
-        <h3>운영 자동화</h3>
-        <p>수강/평가/승인 자동 처리</p>
-      </div>
-      <div class="card">
-        <h3>데이터 분석</h3>
-        <p>교육 효과를 한눈에 확인</p>
+      <div class="pain-grid">
+        <div class="pain-card">
+          <div class="pain-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="12" fill="#FEE2E2"/>
+              <path d="M14 34h20M14 14h20M14 24h12" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M32 20l4 4-4 4" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>엑셀/수기 관리</h3>
+          <p>교육 데이터가 엑셀 파일에 분산되어 있어 관리가 어렵고, 실시간 현황 파악이 불가능합니다.</p>
+        </div>
+        <div class="pain-card">
+          <div class="pain-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="12" fill="#FEE2E2"/>
+              <circle cx="24" cy="24" r="10" stroke="#EF4444" stroke-width="2.5"/>
+              <path d="M24 18v6l4 4" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>수강 현황 파악 어려움</h3>
+          <p>누가, 어떤 교육을 얼마나 수강했는지 한눈에 파악하기 어렵습니다.</p>
+        </div>
+        <div class="pain-card">
+          <div class="pain-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="12" fill="#FEE2E2"/>
+              <path d="M16 32l4-8 4 4 4-12 4 8" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>비효율적 통계 관리</h3>
+          <p>이수율, 수강률 등의 통계를 수동으로 집계하며, 정확성을 보장하기 어렵습니다.</p>
+        </div>
+        <div class="pain-card">
+          <div class="pain-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="12" fill="#FEE2E2"/>
+              <rect x="14" y="14" width="8" height="8" rx="2" stroke="#EF4444" stroke-width="2.5"/>
+              <rect x="26" y="14" width="8" height="8" rx="2" stroke="#EF4444" stroke-width="2.5"/>
+              <rect x="14" y="26" width="8" height="8" rx="2" stroke="#EF4444" stroke-width="2.5"/>
+              <rect x="26" y="26" width="8" height="8" rx="2" stroke="#EF4444" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <h3>분산된 시스템</h3>
+          <p>여러 시스템에 교육 데이터가 흩어져 있어 통합 관리가 불가능합니다.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- AI -->
-  <section class="fade-up">
-    <h2>AI 큐피트</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>AI 추천</h3>
-        <p>자연어 기반 강의 추천</p>
+  <!-- 3. Solution Section -->
+  <section class="section solution" id="solution">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Solution</p>
+        <h2>이제 하나의 LMS로<br>모든 교육을 관리하세요</h2>
       </div>
-      <div class="card">
-        <h3>LRS 분석</h3>
-        <p>학습 패턴 기반 분석</p>
-      </div>
-      <div class="card">
-        <h3>자동 메타데이터</h3>
-        <p>콘텐츠 자동 분석</p>
+      <div class="solution-grid">
+        <div class="solution-card">
+          <div class="solution-icon">
+            <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+              <rect width="56" height="56" rx="16" fill="#DBEAFE"/>
+              <path d="M20 28h16M28 20v16" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="28" cy="28" r="12" stroke="#2563EB" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <h3>통합 관리</h3>
+          <p>교육 과정, 수강생, 이수 현황을 하나의 플랫폼에서 관리합니다.</p>
+        </div>
+        <div class="solution-card">
+          <div class="solution-icon">
+            <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+              <rect width="56" height="56" rx="16" fill="#DBEAFE"/>
+              <path d="M20 28l4 4 8-12" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M36 22v12H24" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>자동화</h3>
+          <p>교육 신청, 승인, 이수 처리까지 자동으로 진행됩니다.</p>
+        </div>
+        <div class="solution-card">
+          <div class="solution-icon">
+            <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+              <rect width="56" height="56" rx="16" fill="#DBEAFE"/>
+              <path d="M20 36l4-8 4 4 4-12 4 8" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>데이터 기반 운영</h3>
+          <p>실시간 대시보드와 리포트로 데이터 기반 의사결정이 가능합니다.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="hero fade-up">
-    <h1>지금 도입하세요</h1>
-    <p>대기업 / 금융권 LMS 구축 경험 기반</p>
-    <a href="#" class="btn">문의하기</a>
+  <!-- 4. Features Section -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Features</p>
+        <h2>체계적인 교육 운영을 위한<br>핵심 기능</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon blue">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M6 26V6h14l6 6v14H6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M20 6v6h6M10 18h12M10 22h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>교육 관리</h3>
+          <ul>
+            <li>과정 개설 / 수정 / 종료</li>
+            <li>온라인/오프라인 교육 지원</li>
+            <li>교육 일정 캘린더</li>
+          </ul>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon green">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+              <path d="M8 26c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>사용자 관리</h3>
+          <ul>
+            <li>조직도 기반 사용자 관리</li>
+            <li>역할별 권한 관리</li>
+            <li>부서/직급별 분류</li>
+          </ul>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon purple">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <rect x="6" y="6" width="20" height="20" rx="3" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 16l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>수강 관리</h3>
+          <ul>
+            <li>신청 / 승인 / 이수 관리</li>
+            <li>자동 이수 처리</li>
+            <li>수강 이력 조회</li>
+          </ul>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon orange">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M6 26l5-10 5 5 5-15 5 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>통계 / 리포트</h3>
+          <ul>
+            <li>이수율 분석 대시보드</li>
+            <li>엑셀 다운로드</li>
+            <li>맞춤형 리포트</li>
+          </ul>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon red">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M16 6v4M16 22v4M6 16h4M22 16h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="16" cy="16" r="6" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3>알림 시스템</h3>
+          <ul>
+            <li>이메일 / 문자 알림</li>
+            <li>교육 일정 리마인드</li>
+            <li>미이수 알림</li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <!-- SCRIPT -->
-  <script>
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('show');
-        }
-      });
-    });
+  <!-- 5. UI Preview Section -->
+  <section class="section preview" id="preview">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Preview</p>
+        <h2>직관적인 UI로<br>쉽게 사용할 수 있습니다</h2>
+      </div>
+      <div class="preview-tabs">
+        <button class="preview-tab active" data-tab="dashboard">대시보드</button>
+        <button class="preview-tab" data-tab="course">수강 관리</button>
+        <button class="preview-tab" data-tab="stats">통계 화면</button>
+      </div>
+      <div class="preview-content">
+        <!-- Dashboard Preview -->
+        <div class="preview-pane active" id="tab-dashboard">
+          <div class="screen-mock">
+            <div class="screen-topbar">
+              <div class="screen-breadcrumb">홈 &gt; 대시보드</div>
+              <div class="screen-user">관리자님</div>
+            </div>
+            <div class="screen-grid">
+              <div class="screen-stat-card c-blue">
+                <div class="screen-stat-label">전체 교육과정</div>
+                <div class="screen-stat-num">48</div>
+                <div class="screen-stat-change up">+5 이번 달</div>
+              </div>
+              <div class="screen-stat-card c-green">
+                <div class="screen-stat-label">진행 중</div>
+                <div class="screen-stat-num">24</div>
+                <div class="screen-stat-change up">12개 모집 중</div>
+              </div>
+              <div class="screen-stat-card c-purple">
+                <div class="screen-stat-label">전체 수강자</div>
+                <div class="screen-stat-num">3,847</div>
+                <div class="screen-stat-change up">+284 이번 달</div>
+              </div>
+              <div class="screen-stat-card c-orange">
+                <div class="screen-stat-label">평균 이수율</div>
+                <div class="screen-stat-num">94.2%</div>
+                <div class="screen-stat-change up">+2.1% 전월 대비</div>
+              </div>
+            </div>
+            <div class="screen-chart-area">
+              <div class="screen-chart-header">
+                <span>월별 교육 이수 현황</span>
+                <span class="screen-chart-legend"><i class="dot blue"></i> 이수 <i class="dot gray"></i> 미이수</span>
+              </div>
+              <div class="screen-chart-bars">
+                <div class="bar-group"><div class="bar b1" style="height:60%"></div><div class="bar b2" style="height:15%"></div><span>1월</span></div>
+                <div class="bar-group"><div class="bar b1" style="height:55%"></div><div class="bar b2" style="height:20%"></div><span>2월</span></div>
+                <div class="bar-group"><div class="bar b1" style="height:70%"></div><div class="bar b2" style="height:10%"></div><span>3월</span></div>
+                <div class="bar-group"><div class="bar b1" style="height:65%"></div><div class="bar b2" style="height:12%"></div><span>4월</span></div>
+                <div class="bar-group"><div class="bar b1" style="height:80%"></div><div class="bar b2" style="height:8%"></div><span>5월</span></div>
+                <div class="bar-group"><div class="bar b1" style="height:75%"></div><div class="bar b2" style="height:10%"></div><span>6월</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Course Management Preview -->
+        <div class="preview-pane" id="tab-course">
+          <div class="screen-mock">
+            <div class="screen-topbar">
+              <div class="screen-breadcrumb">홈 &gt; 수강 관리 &gt; 교육과정 목록</div>
+              <div class="screen-user">관리자님</div>
+            </div>
+            <div class="screen-table-area">
+              <div class="screen-table-header">
+                <span>교육과정 목록</span>
+                <button class="screen-btn">+ 새 교육 개설</button>
+              </div>
+              <table class="screen-table">
+                <thead>
+                  <tr><th>교육명</th><th>기간</th><th>수강인원</th><th>이수율</th><th>상태</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>정보보안 필수교육</td><td>2026.03.01~03.31</td><td>342명</td><td>96%</td><td><span class="badge green">진행 중</span></td></tr>
+                  <tr><td>개인정보보호 교육</td><td>2026.03.15~04.15</td><td>280명</td><td>45%</td><td><span class="badge green">진행 중</span></td></tr>
+                  <tr><td>리더십 과정</td><td>2026.04.01~04.30</td><td>56명</td><td>-</td><td><span class="badge blue">모집 중</span></td></tr>
+                  <tr><td>직무역량 강화교육</td><td>2026.02.01~02.28</td><td>198명</td><td>92%</td><td><span class="badge gray">완료</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <!-- Statistics Preview -->
+        <div class="preview-pane" id="tab-stats">
+          <div class="screen-mock">
+            <div class="screen-topbar">
+              <div class="screen-breadcrumb">홈 &gt; 통계 &gt; 이수율 분석</div>
+              <div class="screen-user">관리자님</div>
+            </div>
+            <div class="screen-stats-area">
+              <div class="stats-summary">
+                <div class="stats-circle">
+                  <svg viewBox="0 0 120 120">
+                    <circle cx="60" cy="60" r="50" fill="none" stroke="#E5E7EB" stroke-width="10"/>
+                    <circle cx="60" cy="60" r="50" fill="none" stroke="#2563EB" stroke-width="10" stroke-dasharray="295" stroke-dashoffset="18" stroke-linecap="round" transform="rotate(-90 60 60)"/>
+                  </svg>
+                  <div class="stats-circle-text">
+                    <strong>94.2%</strong>
+                    <span>전체 이수율</span>
+                  </div>
+                </div>
+                <div class="stats-details">
+                  <div class="stats-row"><span>필수교육 이수율</span><div class="stats-bar-wrap"><div class="stats-bar-fill" style="width:98%"></div></div><strong>98%</strong></div>
+                  <div class="stats-row"><span>직무교육 이수율</span><div class="stats-bar-wrap"><div class="stats-bar-fill" style="width:91%"></div></div><strong>91%</strong></div>
+                  <div class="stats-row"><span>리더십교육 이수율</span><div class="stats-bar-wrap"><div class="stats-bar-fill" style="width:87%"></div></div><strong>87%</strong></div>
+                  <div class="stats-row"><span>선택교육 이수율</span><div class="stats-bar-wrap"><div class="stats-bar-fill" style="width:76%"></div></div><strong>76%</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    document.querySelectorAll('.fade-up').forEach(el => {
-      observer.observe(el);
-    });
-  </script>
+  <!-- 6. Use Cases Section -->
+  <section class="section usecases" id="usecases">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Use Cases</p>
+        <h2>다양한 교육 환경에<br>유연하게 적용됩니다</h2>
+      </div>
+      <div class="usecase-grid">
+        <div class="usecase-card">
+          <div class="usecase-img">
+            <svg viewBox="0 0 200 140" fill="none">
+              <rect width="200" height="140" rx="8" fill="#EFF6FF"/>
+              <rect x="30" y="30" width="140" height="80" rx="6" fill="#DBEAFE"/>
+              <path d="M60 70h80M60 85h50" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="100" cy="50" r="12" fill="#2563EB" opacity="0.3"/>
+              <path d="M96 50l3 3 5-6" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>공공기관 필수교육 관리</h3>
+          <p>정보보안, 개인정보보호, 청렴교육 등 법정 필수교육을 체계적으로 관리하고 이수율을 실시간으로 추적합니다.</p>
+        </div>
+        <div class="usecase-card">
+          <div class="usecase-img">
+            <svg viewBox="0 0 200 140" fill="none">
+              <rect width="200" height="140" rx="8" fill="#EFF6FF"/>
+              <rect x="30" y="30" width="140" height="80" rx="6" fill="#DBEAFE"/>
+              <circle cx="80" cy="60" r="10" fill="#2563EB" opacity="0.3"/>
+              <circle cx="120" cy="60" r="10" fill="#2563EB" opacity="0.3"/>
+              <circle cx="100" cy="80" r="10" fill="#2563EB" opacity="0.3"/>
+              <path d="M80 60l40 0M80 60l20 20M120 60l-20 20" stroke="#2563EB" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3>사내 직무 교육 운영</h3>
+          <p>부서별, 직급별 맞춤 교육 과정을 운영하고, 직원들의 역량 개발을 효과적으로 지원합니다.</p>
+        </div>
+        <div class="usecase-card">
+          <div class="usecase-img">
+            <svg viewBox="0 0 200 140" fill="none">
+              <rect width="200" height="140" rx="8" fill="#EFF6FF"/>
+              <rect x="30" y="30" width="140" height="80" rx="6" fill="#DBEAFE"/>
+              <rect x="50" y="50" width="40" height="30" rx="4" fill="#2563EB" opacity="0.2"/>
+              <rect x="110" y="50" width="40" height="30" rx="4" fill="#2563EB" opacity="0.2"/>
+              <path d="M70 90h60" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+              <path d="M65 60l5 5-5 5" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>온라인 강의 플랫폼 구축</h3>
+          <p>VOD, 실시간 화상 강의 등 다양한 온라인 교육 콘텐츠를 통합하여 운영할 수 있습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- 7. Benefits Section -->
+  <section class="section benefits" id="benefits">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Benefits</p>
+        <h2>도입 후 이런 효과를<br>기대할 수 있습니다</h2>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-metric">70%</div>
+          <h3>교육 운영 시간 감소</h3>
+          <p>수작업 대비 교육 운영에 소요되는 시간을 대폭 줄여줍니다.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-metric">95%+</div>
+          <h3>이수율 향상</h3>
+          <p>자동 알림과 체계적 관리로 교육 이수율이 크게 향상됩니다.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-metric">50%</div>
+          <h3>관리 비용 절감</h3>
+          <p>인력 및 시스템 관리 비용을 절반 이상 절감할 수 있습니다.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-metric">Real-time</div>
+          <h3>데이터 기반 의사결정</h3>
+          <p>실시간 데이터와 분석 리포트로 근거 있는 의사결정이 가능합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Trust Section -->
+  <section class="section trust" id="trust">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Trusted by</p>
+        <h2>많은 기관에서<br>EduFlow를 신뢰합니다</h2>
+      </div>
+      <div class="trust-numbers">
+        <div class="trust-item">
+          <div class="trust-num" data-count="150">0</div>
+          <p>도입 기관</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-num" data-count="500000">0</div>
+          <p>누적 수강자</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-num" data-count="1200">0</div>
+          <p>구축 사례</p>
+        </div>
+      </div>
+      <div class="trust-logos">
+        <div class="logo-item"><div class="logo-placeholder">기관 A</div></div>
+        <div class="logo-item"><div class="logo-placeholder">기관 B</div></div>
+        <div class="logo-item"><div class="logo-placeholder">기관 C</div></div>
+        <div class="logo-item"><div class="logo-placeholder">기관 D</div></div>
+        <div class="logo-item"><div class="logo-placeholder">기관 E</div></div>
+        <div class="logo-item"><div class="logo-placeholder">기관 F</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. CTA Section -->
+  <section class="section cta" id="contact">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <h2>지금 바로 LMS 도입을<br>시작하세요</h2>
+          <p>교육 운영의 효율성을 높이고 싶으신가요?<br>전문 컨설턴트가 기관에 맞는 최적의 솔루션을 제안해드립니다.</p>
+        </div>
+        <form class="cta-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="org">기관/회사명 <span>*</span></label>
+              <input type="text" id="org" name="org" placeholder="기관명을 입력하세요" required>
+            </div>
+            <div class="form-group">
+              <label for="name">담당자명 <span>*</span></label>
+              <input type="text" id="name" name="name" placeholder="이름을 입력하세요" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">이메일 <span>*</span></label>
+              <input type="email" id="email" name="email" placeholder="이메일을 입력하세요" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">연락처 <span>*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="010-0000-0000" required>
+            </div>
+          </div>
+          <div class="form-group full">
+            <label for="message">문의 내용</label>
+            <textarea id="message" name="message" rows="4" placeholder="도입 관련 궁금한 점을 남겨주세요"></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-lg">도입 문의하기</button>
+            <button type="button" class="btn btn-outline btn-lg" id="demoBtn">데모 요청</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <div class="footer-logo">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#2563EB"/>
+            <path d="M8 22V10l8 4-8 4V22zm8-4l8-4v8l-8-4z" fill="#fff"/>
+          </svg>
+          <span>EduFlow</span>
+        </div>
+        <p class="footer-desc">교육 운영의 복잡함을 줄이고,<br>체계적으로 관리할 수 있는 LMS</p>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>서울특별시 강남구 테헤란로 123, 12층</p>
+        <p>Tel. 02-1234-5678</p>
+        <p>Email. contact@eduflow.co.kr</p>
+      </div>
+      <div class="footer-links">
+        <h4>Links</h4>
+        <a href="#">서비스 소개</a>
+        <a href="#">이용약관</a>
+        <a href="#">개인정보 처리방침</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 EduFlow. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
-
 </html>
